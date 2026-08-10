@@ -1,0 +1,7 @@
+pytest==9.1.1
+pytest-cov==6.2.1
+ruff==0.16.2
+black==26.5.1
+hatchling
+editables
+build

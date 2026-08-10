@@ -1,0 +1,42 @@
+name: Publish to PyPI
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # id-token es necesario para trusted publishing (OIDC) en PyPI.
+  id-token: write
+
+jobs:
+  publish:
+    name: Build and publish financial-engine
+    runs-on: ubuntu-latest
+    environment: pypi
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build tooling
+        run: |
+          python -m pip install --upgrade pip
+          pip install hatchling build
+
+      - name: Build sdist + wheel
+        run: python -m build
+
+      - name: Publish package to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        # Trusted publishing (OIDC): no requiere secretos si la "publisher" está
+        # configurada en PyPI para este repositorio (Settings > Publishers).
+        # Alternativa clásica con token: descomentar las dos líneas siguientes
+        # y configurar el secreto PYPI_API_TOKEN en el repositorio.
+        # with:
+        #   password: ${{ secrets.PYPI_API_TOKEN }}

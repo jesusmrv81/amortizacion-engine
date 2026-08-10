@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "financial-engine"
+version = "0.1.0"
+description = "Motor puro y stateless de tablas de amortizacion con 13 modalidades de credito."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Jesus Ramirez", email = "jesusmarcos81@gmail.com" },
+]
+keywords = [
+    "amortization",
+    "loan",
+    "credit",
+    "finance",
+    "schedule",
+    "interest",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Repository = "https://github.com/jesusmrv81/amortizacion-engine"
+Documentation = "https://github.com/jesusmrv81/amortizacion-engine#readme"
+
+[project.optional-dependencies]
+pydantic = ["pydantic>=2.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.coverage.run]
+source = ["financial_engine"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 90
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

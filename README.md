@@ -1,11 +1,11 @@
-# financial-engine
+# amortizacion-engine
 
 Motor **puro y stateless** de tablas de amortización en Python: 13 modalidades
 de crédito con precisión `decimal.Decimal` exacta, API mínima (`simulate()`),
 cero dependencias duras y resultados serializables (`to_dict()` / `to_json()`).
 
-[![PyPI](https://img.shields.io/pypi/v/financial-engine.svg)](https://pypi.org/project/financial-engine/)
-[![Python](https://img.shields.io/pypi/pyversions/financial-engine.svg)](https://pypi.org/project/financial-engine/)
+[![PyPI](https://img.shields.io/pypi/v/amortizacion-engine.svg)](https://pypi.org/project/amortizacion-engine/)
+[![Python](https://img.shields.io/pypi/pyversions/amortizacion-engine.svg)](https://pypi.org/project/amortizacion-engine/)
 [![CI](https://img.shields.io/github/actions/workflow/status/jesusmrv81/amortizacion-engine/ci.yml?branch=master&label=CI)](https://github.com/jesusmrv81/amortizacion-engine/actions)
 [![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/jesusmrv81/amortizacion-engine)
 [![License](https://img.shields.io/github/license/jesusmrv81/amortizacion-engine.svg)](LICENSE)
@@ -52,13 +52,13 @@ Requiere **Python >= 3.10** y no tiene dependencias duras (solo libreria
 estandar; el extra `pydantic` es opcional).
 
 ```bash
-pip install financial-engine
+pip install amortizacion-engine
 ```
 
 Con soporte opcional de Pydantic (validacion adicional de los modelos):
 
 ```bash
-pip install "financial-engine[pydantic]"
+pip install "amortizacion-engine[pydantic]"
 ```
 
 ## Quickstart

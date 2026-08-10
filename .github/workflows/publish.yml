@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   publish:
-    name: Build and publish financial-engine
+    name: Build and publish amortizacion-engine
     runs-on: ubuntu-latest
     environment: pypi
     steps:

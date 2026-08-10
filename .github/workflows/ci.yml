@@ -53,5 +53,5 @@ jobs:
 
       - name: Verify wheel imports
         run: |
-          python -m pip install --force-reinstall --no-deps dist/financial_engine-*.whl
+          python -m pip install --force-reinstall --no-deps dist/amortizacion_engine-*.whl
           python -c "from financial_engine import simulate, AmortizationMode; r = simulate(mode=AmortizationMode.FRENCH_FIXED_PAYMENT, principal='15000.00', annual_rate='0.24', periods=12, start_date='2026-08-09'); assert str(r.summary.total_interest) == '2020.68'; print('wheel OK: total_interest=2020.68')"

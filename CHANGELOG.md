@@ -1,6 +1,6 @@
 # Changelog
 
-Todos los cambios notables de `financial-engine` se documentan en este
+Todos los cambios notables de `amortizacion-engine` se documentan en este
 archivo. El formato sigue [Keep a Changelog](https://keepachangelog.com/es/1.1.0/)
 y el versionado [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
@@ -12,7 +12,7 @@ con precisión decimal exacta.
 
 ### Added
 
-- Paquete `financial-engine` 0.1.0 con estructura `src layout` y metadata
+- Paquete `amortizacion-engine` 0.1.0 con estructura `src layout` y metadata
   PEP 621 (`pyproject.toml`, backend `hatchling`), Python >= 3.10 y cero
   dependencias duras (extra opcional `pydantic`).
 - Motor `simulate()` como API pública única: semántica *request XOR kwargs*,

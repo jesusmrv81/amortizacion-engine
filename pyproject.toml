@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "financial-engine"
+name = "amortizacion-engine"
 version = "0.1.0"
 description = "Motor puro y stateless de tablas de amortizacion con 13 modalidades de credito."
 readme = "README.md"
@@ -37,6 +37,11 @@ Documentation = "https://github.com/jesusmrv81/amortizacion-engine#readme"
 
 [project.optional-dependencies]
 pydantic = ["pydantic>=2.0"]
+
+[tool.hatch.build.targets.wheel]
+# El nombre del paquete en PyPI es amortizacion-engine, pero el modulo
+# importable se mantiene como financial_engine: se empaqueta explícitamente.
+packages = ["src/financial_engine"]
 
 [tool.ruff]
 line-length = 100
